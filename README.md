@@ -55,6 +55,8 @@ A comprehensive mental health platform designed specifically for students to tra
    npm run dev
    ```
 
+   **Verification:** Before starting the frontend, confirm that the backend is running by opening `http://localhost:5000` (or the configured API endpoint). Ensure the server starts without database connection errors.
+
 3. **Frontend Setup**
    ```bash
    cd frontend
