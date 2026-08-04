@@ -393,3 +393,4 @@ exports.getCounselorStats = async (req, res) => {
     });
   }
 };
+.catch(err => console.error("Promise.all failed:", err));
