@@ -68,7 +68,7 @@ function computeRmssd(rrMs: number[]): number | null {
 
 // Simple classification helpers
 function classifyHeartRate(hr: number | null) {
-  if (hr == null) return { label: "No data", color: "bg-muted" };
+  if (hr === null) return { label: "No data", color: "bg-muted" };
   if (hr < 50) return { label: "Bradycardia risk (low HR)", color: "bg-yellow-500" };
   if (hr > 100) return { label: "Tachycardia risk (high HR)", color: "bg-red-500" };
   return { label: "Normal range", color: "bg-green-500" };
