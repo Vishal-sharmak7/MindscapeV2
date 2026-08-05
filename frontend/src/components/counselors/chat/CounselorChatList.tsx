@@ -83,7 +83,7 @@ const CounselorChatList = ({ activeThreadId, onSelectThread }: CounselorChatList
 
   const getPreview = (messages: any[]) => {
     if (messages.length === 0) return 'No messages yet';
-    const lastMessage = messages[messages.length - 1];
+    const lastMessage = messages.at(-1);
     return lastMessage.content.length > 50 ? lastMessage.content.substring(0, 50) + '...' : lastMessage.content;
   };
 
